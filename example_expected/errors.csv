@@ -1,0 +1,7 @@
+source_file,row_number,record_id,product_id,error_codes
+sample_20.json,15,SAMPLE-0015,S0007,same_timestamp_conflict
+sample_20.json,16,SAMPLE-0016,,missing_product_id
+sample_20.json,17,SAMPLE-0017,S0002,missing_title_en
+sample_20.json,18,SAMPLE-0018,S0003,missing_city
+sample_20.json,19,SAMPLE-0019,S0004,invalid_price
+sample_20.json,20,SAMPLE-0020,S0005,invalid_price

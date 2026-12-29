@@ -1,0 +1,12 @@
+{
+  "input_rows": 20,
+  "inserted": 8,
+  "updated": 4,
+  "unchanged": 1,
+  "stale": 1,
+  "invalid": 5,
+  "conflict": 1,
+  "total_products": 8,
+  "active_products": 7,
+  "inactive_products": 1
+}

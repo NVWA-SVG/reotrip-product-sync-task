@@ -1,0 +1,8 @@
+product_id,title_en,city,price,currency,status,updated_at
+S0001,"Old Town ""Highlights"" Walk 1",Shanghai,199,USD,active,2026-10-28T09:00:00Z
+S0002,River Cruise 2,Beijing,199,THB,active,2026-10-28T09:00:00Z
+S0003,Airport Shared Transfer 3,Bangkok,199,CNY,active,2026-10-28T09:00:00Z
+S0004,Garden Admission 4,Chengdu,104,USD,active,2026-10-28T08:00:00Z
+S0005,"City Museum, Entry Ticket 5",Guangzhou,105,THB,active,2026-10-28T08:00:00Z
+S0007,River Cruise 7,Beijing,107,USD,active,2026-10-28T08:00:00Z
+S0008,Airport Shared Transfer 8,Bangkok,108,THB,active,2026-10-28T08:00:00Z

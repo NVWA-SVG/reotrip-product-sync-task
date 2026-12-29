@@ -1,0 +1,202 @@
+[
+  {
+    "record_id": "SAMPLE-0001",
+    "product_id": "S0001",
+    "title_en": "Old Town \"Highlights\" Walk 1",
+    "city": "Shanghai",
+    "price": 101,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0002",
+    "product_id": "S0002",
+    "title_en": "River Cruise 2",
+    "city": "Beijing",
+    "price": 102,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0003",
+    "product_id": "S0003",
+    "title_en": "Airport Shared Transfer 3",
+    "city": "Bangkok",
+    "price": 103,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0004",
+    "product_id": "S0004",
+    "title_en": "Garden Admission 4",
+    "city": "Chengdu",
+    "price": 104,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0005",
+    "product_id": "S0005",
+    "title_en": "City Museum, Entry Ticket 5",
+    "city": "Guangzhou",
+    "price": 105,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0006",
+    "product_id": "S0006",
+    "title_en": "Old Town \"Highlights\" Walk 6",
+    "city": "Shanghai",
+    "price": 106,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0007",
+    "product_id": "S0007",
+    "title_en": "River Cruise 7",
+    "city": "Beijing",
+    "price": 107,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0008",
+    "product_id": "S0008",
+    "title_en": "Airport Shared Transfer 8",
+    "city": "Bangkok",
+    "price": 108,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0009",
+    "product_id": "S0001",
+    "title_en": "Old Town \"Highlights\" Walk 1",
+    "city": "Shanghai",
+    "price": 199,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T09:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0010",
+    "product_id": "S0002",
+    "title_en": "River Cruise 2",
+    "city": "Beijing",
+    "price": 199,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T09:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0011",
+    "product_id": "S0003",
+    "title_en": "Airport Shared Transfer 3",
+    "city": "Bangkok",
+    "price": 199,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T09:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0012",
+    "product_id": "S0004",
+    "title_en": "Garden Admission 4",
+    "city": "Chengdu",
+    "price": 104,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0013",
+    "product_id": "S0005",
+    "title_en": "City Museum, Entry Ticket 5",
+    "city": "Guangzhou",
+    "price": 105,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0014",
+    "product_id": "S0006",
+    "title_en": "Old Town \"Highlights\" Walk 6",
+    "city": "Shanghai",
+    "price": 106,
+    "currency": "CNY",
+    "status": "inactive",
+    "updated_at": "2026-10-28T10:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0015",
+    "product_id": "S0007",
+    "title_en": "River Cruise 7",
+    "city": "Beijing",
+    "price": 999,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0016",
+    "product_id": " ",
+    "title_en": "Old Town \"Highlights\" Walk 1",
+    "city": "Shanghai",
+    "price": 101,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0017",
+    "product_id": "S0002",
+    "title_en": "",
+    "city": "Beijing",
+    "price": 102,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0018",
+    "product_id": "S0003",
+    "title_en": "Airport Shared Transfer 3",
+    "city": null,
+    "price": 103,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0019",
+    "product_id": "S0004",
+    "title_en": "Garden Admission 4",
+    "city": "Chengdu",
+    "price": 0,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "SAMPLE-0020",
+    "product_id": "S0005",
+    "title_en": "City Museum, Entry Ticket 5",
+    "city": "Guangzhou",
+    "price": -10,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  }
+]

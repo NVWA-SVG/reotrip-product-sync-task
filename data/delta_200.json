@@ -1,0 +1,2002 @@
+[
+  {
+    "record_id": "DELTA-0001",
+    "product_id": "P0801",
+    "title_en": "Old Town \"Highlights\" Walk 801",
+    "city": "Shanghai",
+    "price": 151,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0002",
+    "product_id": "P0802",
+    "title_en": "River Cruise 802",
+    "city": "Beijing",
+    "price": 152,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0003",
+    "product_id": "P0803",
+    "title_en": "Airport Shared Transfer 803",
+    "city": "Bangkok",
+    "price": 153,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0004",
+    "product_id": "P0804",
+    "title_en": "Garden Admission 804",
+    "city": "Chengdu",
+    "price": 154,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0005",
+    "product_id": "P0805",
+    "title_en": "City Museum, Entry Ticket 805",
+    "city": "Guangzhou",
+    "price": 155,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0006",
+    "product_id": "P0806",
+    "title_en": "Old Town \"Highlights\" Walk 806",
+    "city": "Shanghai",
+    "price": 156,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0007",
+    "product_id": "P0807",
+    "title_en": "River Cruise 807",
+    "city": "Beijing",
+    "price": 157,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0008",
+    "product_id": "P0808",
+    "title_en": "Airport Shared Transfer 808",
+    "city": "Bangkok",
+    "price": 158,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0009",
+    "product_id": "P0809",
+    "title_en": "Garden Admission 809",
+    "city": "Chengdu",
+    "price": 159,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0010",
+    "product_id": "P0810",
+    "title_en": "City Museum, Entry Ticket 810",
+    "city": "Guangzhou",
+    "price": 160,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0011",
+    "product_id": "P0811",
+    "title_en": "Old Town \"Highlights\" Walk 811",
+    "city": "Shanghai",
+    "price": 161,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0012",
+    "product_id": "P0812",
+    "title_en": "River Cruise 812",
+    "city": "Beijing",
+    "price": 162,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0013",
+    "product_id": "P0813",
+    "title_en": "Airport Shared Transfer 813",
+    "city": "Bangkok",
+    "price": 163,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0014",
+    "product_id": "P0814",
+    "title_en": "Garden Admission 814",
+    "city": "Chengdu",
+    "price": 164,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0015",
+    "product_id": "P0815",
+    "title_en": "City Museum, Entry Ticket 815",
+    "city": "Guangzhou",
+    "price": 165,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0016",
+    "product_id": "P0816",
+    "title_en": "Old Town \"Highlights\" Walk 816",
+    "city": "Shanghai",
+    "price": 166,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0017",
+    "product_id": "P0817",
+    "title_en": "River Cruise 817",
+    "city": "Beijing",
+    "price": 167,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0018",
+    "product_id": "P0818",
+    "title_en": "Airport Shared Transfer 818",
+    "city": "Bangkok",
+    "price": 168,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0019",
+    "product_id": "P0819",
+    "title_en": "Garden Admission 819",
+    "city": "Chengdu",
+    "price": 169,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0020",
+    "product_id": "P0820",
+    "title_en": "City Museum, Entry Ticket 820",
+    "city": "Guangzhou",
+    "price": 170,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0021",
+    "product_id": "P0821",
+    "title_en": "Old Town \"Highlights\" Walk 821",
+    "city": "Shanghai",
+    "price": 171,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0022",
+    "product_id": "P0822",
+    "title_en": "River Cruise 822",
+    "city": "Beijing",
+    "price": 172,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0023",
+    "product_id": "P0823",
+    "title_en": "Airport Shared Transfer 823",
+    "city": "Bangkok",
+    "price": 173,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0024",
+    "product_id": "P0824",
+    "title_en": "Garden Admission 824",
+    "city": "Chengdu",
+    "price": 174,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0025",
+    "product_id": "P0825",
+    "title_en": "City Museum, Entry Ticket 825",
+    "city": "Guangzhou",
+    "price": 100,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0026",
+    "product_id": "P0826",
+    "title_en": "Old Town \"Highlights\" Walk 826",
+    "city": "Shanghai",
+    "price": 101,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0027",
+    "product_id": "P0827",
+    "title_en": "River Cruise 827",
+    "city": "Beijing",
+    "price": 102,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0028",
+    "product_id": "P0828",
+    "title_en": "Airport Shared Transfer 828",
+    "city": "Bangkok",
+    "price": 103,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0029",
+    "product_id": "P0829",
+    "title_en": "Garden Admission 829",
+    "city": "Chengdu",
+    "price": 104,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0030",
+    "product_id": "P0830",
+    "title_en": "City Museum, Entry Ticket 830",
+    "city": "Guangzhou",
+    "price": 105,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0031",
+    "product_id": "P0831",
+    "title_en": "Old Town \"Highlights\" Walk 831",
+    "city": "Shanghai",
+    "price": 106,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0032",
+    "product_id": "P0832",
+    "title_en": "River Cruise 832",
+    "city": "Beijing",
+    "price": 107,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0033",
+    "product_id": "P0833",
+    "title_en": "Airport Shared Transfer 833",
+    "city": "Bangkok",
+    "price": 108,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0034",
+    "product_id": "P0834",
+    "title_en": "Garden Admission 834",
+    "city": "Chengdu",
+    "price": 109,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0035",
+    "product_id": "P0835",
+    "title_en": "City Museum, Entry Ticket 835",
+    "city": "Guangzhou",
+    "price": 110,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0036",
+    "product_id": "P0836",
+    "title_en": "Old Town \"Highlights\" Walk 836",
+    "city": "Shanghai",
+    "price": 111,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0037",
+    "product_id": "P0837",
+    "title_en": "River Cruise 837",
+    "city": "Beijing",
+    "price": 112,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0038",
+    "product_id": "P0838",
+    "title_en": "Airport Shared Transfer 838",
+    "city": "Bangkok",
+    "price": 113,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0039",
+    "product_id": "P0839",
+    "title_en": "Garden Admission 839",
+    "city": "Chengdu",
+    "price": 114,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0040",
+    "product_id": "P0840",
+    "title_en": "City Museum, Entry Ticket 840",
+    "city": "Guangzhou",
+    "price": 115,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0041",
+    "product_id": "P0841",
+    "title_en": "Old Town \"Highlights\" Walk 841",
+    "city": "Shanghai",
+    "price": 116,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0042",
+    "product_id": "P0842",
+    "title_en": "River Cruise 842",
+    "city": "Beijing",
+    "price": 117,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0043",
+    "product_id": "P0843",
+    "title_en": "Airport Shared Transfer 843",
+    "city": "Bangkok",
+    "price": 118,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0044",
+    "product_id": "P0844",
+    "title_en": "Garden Admission 844",
+    "city": "Chengdu",
+    "price": 119,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0045",
+    "product_id": "P0845",
+    "title_en": "City Museum, Entry Ticket 845",
+    "city": "Guangzhou",
+    "price": 120,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0046",
+    "product_id": "P0846",
+    "title_en": "Old Town \"Highlights\" Walk 846",
+    "city": "Shanghai",
+    "price": 121,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0047",
+    "product_id": "P0847",
+    "title_en": "River Cruise 847",
+    "city": "Beijing",
+    "price": 122,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0048",
+    "product_id": "P0848",
+    "title_en": "Airport Shared Transfer 848",
+    "city": "Bangkok",
+    "price": 123,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0049",
+    "product_id": "P0849",
+    "title_en": "Garden Admission 849",
+    "city": "Chengdu",
+    "price": 124,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0050",
+    "product_id": "P0850",
+    "title_en": "City Museum, Entry Ticket 850",
+    "city": "Guangzhou",
+    "price": 125,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0051",
+    "product_id": "P0001",
+    "title_en": "Old Town \"Highlights\" Walk 1",
+    "city": "Shanghai",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0052",
+    "product_id": "P0002",
+    "title_en": "River Cruise 2",
+    "city": "Beijing",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0053",
+    "product_id": "P0003",
+    "title_en": "Airport Shared Transfer 3",
+    "city": "Bangkok",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0054",
+    "product_id": "P0004",
+    "title_en": "Garden Admission 4",
+    "city": "Chengdu",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0055",
+    "product_id": "P0005",
+    "title_en": "City Museum, Entry Ticket 5",
+    "city": "Guangzhou",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0056",
+    "product_id": "P0006",
+    "title_en": "Old Town \"Highlights\" Walk 6",
+    "city": "Shanghai",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0057",
+    "product_id": "P0007",
+    "title_en": "River Cruise 7",
+    "city": "Beijing",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0058",
+    "product_id": "P0008",
+    "title_en": "Airport Shared Transfer 8",
+    "city": "Bangkok",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0059",
+    "product_id": "P0009",
+    "title_en": "Garden Admission 9",
+    "city": "Chengdu",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0060",
+    "product_id": "P0010",
+    "title_en": "City Museum, Entry Ticket 10",
+    "city": "Guangzhou",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0061",
+    "product_id": "P0011",
+    "title_en": "Old Town \"Highlights\" Walk 11",
+    "city": "Shanghai",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0062",
+    "product_id": "P0012",
+    "title_en": "River Cruise 12",
+    "city": "Beijing",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0063",
+    "product_id": "P0013",
+    "title_en": "Airport Shared Transfer 13",
+    "city": "Bangkok",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0064",
+    "product_id": "P0014",
+    "title_en": "Garden Admission 14",
+    "city": "Chengdu",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0065",
+    "product_id": "P0015",
+    "title_en": "City Museum, Entry Ticket 15",
+    "city": "Guangzhou",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0066",
+    "product_id": "P0016",
+    "title_en": "Old Town \"Highlights\" Walk 16",
+    "city": "Shanghai",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0067",
+    "product_id": "P0017",
+    "title_en": "River Cruise 17",
+    "city": "Beijing",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0068",
+    "product_id": "P0018",
+    "title_en": "Airport Shared Transfer 18",
+    "city": "Bangkok",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0069",
+    "product_id": "P0019",
+    "title_en": "Garden Admission 19",
+    "city": "Chengdu",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0070",
+    "product_id": "P0020",
+    "title_en": "City Museum, Entry Ticket 20",
+    "city": "Guangzhou",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0071",
+    "product_id": "P0021",
+    "title_en": "Old Town \"Highlights\" Walk 21",
+    "city": "Shanghai",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0072",
+    "product_id": "P0022",
+    "title_en": "River Cruise 22",
+    "city": "Beijing",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0073",
+    "product_id": "P0023",
+    "title_en": "Airport Shared Transfer 23",
+    "city": "Bangkok",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0074",
+    "product_id": "P0024",
+    "title_en": "Garden Admission 24",
+    "city": "Chengdu",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0075",
+    "product_id": "P0025",
+    "title_en": "City Museum, Entry Ticket 25",
+    "city": "Guangzhou",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0076",
+    "product_id": "P0026",
+    "title_en": "Old Town \"Highlights\" Walk 26",
+    "city": "Shanghai",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0077",
+    "product_id": "P0027",
+    "title_en": "River Cruise 27",
+    "city": "Beijing",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0078",
+    "product_id": "P0028",
+    "title_en": "Airport Shared Transfer 28",
+    "city": "Bangkok",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0079",
+    "product_id": "P0029",
+    "title_en": "Garden Admission 29",
+    "city": "Chengdu",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0080",
+    "product_id": "P0030",
+    "title_en": "City Museum, Entry Ticket 30",
+    "city": "Guangzhou",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0081",
+    "product_id": "P0031",
+    "title_en": "Old Town \"Highlights\" Walk 31",
+    "city": "Shanghai",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0082",
+    "product_id": "P0032",
+    "title_en": "River Cruise 32",
+    "city": "Beijing",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0083",
+    "product_id": "P0033",
+    "title_en": "Airport Shared Transfer 33",
+    "city": "Bangkok",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0084",
+    "product_id": "P0034",
+    "title_en": "Garden Admission 34",
+    "city": "Chengdu",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0085",
+    "product_id": "P0035",
+    "title_en": "City Museum, Entry Ticket 35",
+    "city": "Guangzhou",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0086",
+    "product_id": "P0036",
+    "title_en": "Old Town \"Highlights\" Walk 36",
+    "city": "Shanghai",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0087",
+    "product_id": "P0037",
+    "title_en": "River Cruise 37",
+    "city": "Beijing",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0088",
+    "product_id": "P0038",
+    "title_en": "Airport Shared Transfer 38",
+    "city": "Bangkok",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0089",
+    "product_id": "P0039",
+    "title_en": "Garden Admission 39",
+    "city": "Chengdu",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0090",
+    "product_id": "P0040",
+    "title_en": "City Museum, Entry Ticket 40",
+    "city": "Guangzhou",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0091",
+    "product_id": "P0041",
+    "title_en": "Old Town \"Highlights\" Walk 41",
+    "city": "Shanghai",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0092",
+    "product_id": "P0042",
+    "title_en": "River Cruise 42",
+    "city": "Beijing",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0093",
+    "product_id": "P0043",
+    "title_en": "Airport Shared Transfer 43",
+    "city": "Bangkok",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0094",
+    "product_id": "P0044",
+    "title_en": "Garden Admission 44",
+    "city": "Chengdu",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0095",
+    "product_id": "P0045",
+    "title_en": "City Museum, Entry Ticket 45",
+    "city": "Guangzhou",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0096",
+    "product_id": "P0046",
+    "title_en": "Old Town \"Highlights\" Walk 46",
+    "city": "Shanghai",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0097",
+    "product_id": "P0047",
+    "title_en": "River Cruise 47",
+    "city": "Beijing",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0098",
+    "product_id": "P0048",
+    "title_en": "Airport Shared Transfer 48",
+    "city": "Bangkok",
+    "price": 299.5,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0099",
+    "product_id": "P0049",
+    "title_en": "Garden Admission 49",
+    "city": "Chengdu",
+    "price": 299.5,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0100",
+    "product_id": "P0050",
+    "title_en": "City Museum, Entry Ticket 50",
+    "city": "Guangzhou",
+    "price": 299.5,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0101",
+    "product_id": "P0051",
+    "title_en": "Old Town \"Highlights\" Walk 51",
+    "city": "Shanghai",
+    "price": 151,
+    "currency": "CNY",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0102",
+    "product_id": "P0052",
+    "title_en": "River Cruise 52",
+    "city": "Beijing",
+    "price": 152,
+    "currency": "USD",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0103",
+    "product_id": "P0053",
+    "title_en": "Airport Shared Transfer 53",
+    "city": "Bangkok",
+    "price": 153,
+    "currency": "THB",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0104",
+    "product_id": "P0054",
+    "title_en": "Garden Admission 54",
+    "city": "Chengdu",
+    "price": 154,
+    "currency": "CNY",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0105",
+    "product_id": "P0055",
+    "title_en": "City Museum, Entry Ticket 55",
+    "city": "Guangzhou",
+    "price": 155,
+    "currency": "USD",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0106",
+    "product_id": "P0056",
+    "title_en": "Old Town \"Highlights\" Walk 56",
+    "city": "Shanghai",
+    "price": 156,
+    "currency": "THB",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0107",
+    "product_id": "P0057",
+    "title_en": "River Cruise 57",
+    "city": "Beijing",
+    "price": 157,
+    "currency": "CNY",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0108",
+    "product_id": "P0058",
+    "title_en": "Airport Shared Transfer 58",
+    "city": "Bangkok",
+    "price": 158,
+    "currency": "USD",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0109",
+    "product_id": "P0059",
+    "title_en": "Garden Admission 59",
+    "city": "Chengdu",
+    "price": 159,
+    "currency": "THB",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0110",
+    "product_id": "P0060",
+    "title_en": "City Museum, Entry Ticket 60",
+    "city": "Guangzhou",
+    "price": 160,
+    "currency": "CNY",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0111",
+    "product_id": "P0061",
+    "title_en": "Old Town \"Highlights\" Walk 61",
+    "city": "Shanghai",
+    "price": 161,
+    "currency": "USD",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0112",
+    "product_id": "P0062",
+    "title_en": "River Cruise 62",
+    "city": "Beijing",
+    "price": 162,
+    "currency": "THB",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0113",
+    "product_id": "P0063",
+    "title_en": "Airport Shared Transfer 63",
+    "city": "Bangkok",
+    "price": 163,
+    "currency": "CNY",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0114",
+    "product_id": "P0064",
+    "title_en": "Garden Admission 64",
+    "city": "Chengdu",
+    "price": 164,
+    "currency": "USD",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0115",
+    "product_id": "P0065",
+    "title_en": "City Museum, Entry Ticket 65",
+    "city": "Guangzhou",
+    "price": 165,
+    "currency": "THB",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0116",
+    "product_id": "P0066",
+    "title_en": "Old Town \"Highlights\" Walk 66",
+    "city": "Shanghai",
+    "price": 166,
+    "currency": "CNY",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0117",
+    "product_id": "P0067",
+    "title_en": "River Cruise 67",
+    "city": "Beijing",
+    "price": 167,
+    "currency": "USD",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0118",
+    "product_id": "P0068",
+    "title_en": "Airport Shared Transfer 68",
+    "city": "Bangkok",
+    "price": 168,
+    "currency": "THB",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0119",
+    "product_id": "P0069",
+    "title_en": "Garden Admission 69",
+    "city": "Chengdu",
+    "price": 169,
+    "currency": "CNY",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0120",
+    "product_id": "P0070",
+    "title_en": "City Museum, Entry Ticket 70",
+    "city": "Guangzhou",
+    "price": 170,
+    "currency": "USD",
+    "status": "inactive",
+    "updated_at": "2026-10-29T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0121",
+    "product_id": "P0081",
+    "title_en": "Old Town \"Highlights\" Walk 81",
+    "city": "Shanghai",
+    "price": 106,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T10:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0122",
+    "product_id": "P0082",
+    "title_en": "River Cruise 82",
+    "city": "Beijing",
+    "price": 107,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T10:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0123",
+    "product_id": "P0083",
+    "title_en": "Airport Shared Transfer 83",
+    "city": "Bangkok",
+    "price": 108,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T10:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0124",
+    "product_id": "P0084",
+    "title_en": "Garden Admission 84",
+    "city": "Chengdu",
+    "price": 109,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T10:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0125",
+    "product_id": "P0085",
+    "title_en": "City Museum, Entry Ticket 85",
+    "city": "Guangzhou",
+    "price": 110,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T10:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0126",
+    "product_id": "P0086",
+    "title_en": "Old Town \"Highlights\" Walk 86",
+    "city": "Shanghai",
+    "price": 111,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T10:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0127",
+    "product_id": "P0087",
+    "title_en": "River Cruise 87",
+    "city": "Beijing",
+    "price": 112,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T10:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0128",
+    "product_id": "P0088",
+    "title_en": "Airport Shared Transfer 88",
+    "city": "Bangkok",
+    "price": 113,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-29T10:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0129",
+    "product_id": "P0089",
+    "title_en": "Garden Admission 89",
+    "city": "Chengdu",
+    "price": 114,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-29T10:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0130",
+    "product_id": "P0090",
+    "title_en": "City Museum, Entry Ticket 90",
+    "city": "Guangzhou",
+    "price": 115,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-29T10:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0131",
+    "product_id": "P0201",
+    "title_en": "Old Town \"Highlights\" Walk 201",
+    "city": "Shanghai",
+    "price": 151,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0132",
+    "product_id": "P0202",
+    "title_en": "River Cruise 202",
+    "city": "Beijing",
+    "price": 152,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0133",
+    "product_id": "P0203",
+    "title_en": "Airport Shared Transfer 203",
+    "city": "Bangkok",
+    "price": 153,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0134",
+    "product_id": "P0204",
+    "title_en": "Garden Admission 204",
+    "city": "Chengdu",
+    "price": 154,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0135",
+    "product_id": "P0205",
+    "title_en": "City Museum, Entry Ticket 205",
+    "city": "Guangzhou",
+    "price": 155,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0136",
+    "product_id": "P0206",
+    "title_en": "Old Town \"Highlights\" Walk 206",
+    "city": "Shanghai",
+    "price": 156,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0137",
+    "product_id": "P0207",
+    "title_en": "River Cruise 207",
+    "city": "Beijing",
+    "price": 157,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0138",
+    "product_id": "P0208",
+    "title_en": "Airport Shared Transfer 208",
+    "city": "Bangkok",
+    "price": 158,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0139",
+    "product_id": "P0209",
+    "title_en": "Garden Admission 209",
+    "city": "Chengdu",
+    "price": 159,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0140",
+    "product_id": "P0210",
+    "title_en": "City Museum, Entry Ticket 210",
+    "city": "Guangzhou",
+    "price": 160,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0141",
+    "product_id": "P0211",
+    "title_en": "Old Town \"Highlights\" Walk 211",
+    "city": "Shanghai",
+    "price": 161,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0142",
+    "product_id": "P0212",
+    "title_en": "River Cruise 212",
+    "city": "Beijing",
+    "price": 162,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0143",
+    "product_id": "P0213",
+    "title_en": "Airport Shared Transfer 213",
+    "city": "Bangkok",
+    "price": 163,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0144",
+    "product_id": "P0214",
+    "title_en": "Garden Admission 214",
+    "city": "Chengdu",
+    "price": 164,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0145",
+    "product_id": "P0215",
+    "title_en": "City Museum, Entry Ticket 215",
+    "city": "Guangzhou",
+    "price": 165,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0146",
+    "product_id": "P0216",
+    "title_en": "Old Town \"Highlights\" Walk 216",
+    "city": "Shanghai",
+    "price": 166,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0147",
+    "product_id": "P0217",
+    "title_en": "River Cruise 217",
+    "city": "Beijing",
+    "price": 167,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0148",
+    "product_id": "P0218",
+    "title_en": "Airport Shared Transfer 218",
+    "city": "Bangkok",
+    "price": 168,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0149",
+    "product_id": "P0219",
+    "title_en": "Garden Admission 219",
+    "city": "Chengdu",
+    "price": 169,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0150",
+    "product_id": "P0220",
+    "title_en": "City Museum, Entry Ticket 220",
+    "city": "Guangzhou",
+    "price": 170,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0151",
+    "product_id": "P0221",
+    "title_en": "Old Town \"Highlights\" Walk 221",
+    "city": "Shanghai",
+    "price": 171,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0152",
+    "product_id": "P0222",
+    "title_en": "River Cruise 222",
+    "city": "Beijing",
+    "price": 172,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0153",
+    "product_id": "P0223",
+    "title_en": "Airport Shared Transfer 223",
+    "city": "Bangkok",
+    "price": 173,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0154",
+    "product_id": "P0224",
+    "title_en": "Garden Admission 224",
+    "city": "Chengdu",
+    "price": 174,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0155",
+    "product_id": "P0225",
+    "title_en": "City Museum, Entry Ticket 225",
+    "city": "Guangzhou",
+    "price": 100,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0156",
+    "product_id": "P0226",
+    "title_en": "Old Town \"Highlights\" Walk 226",
+    "city": "Shanghai",
+    "price": 101,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0157",
+    "product_id": "P0227",
+    "title_en": "River Cruise 227",
+    "city": "Beijing",
+    "price": 102,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0158",
+    "product_id": "P0228",
+    "title_en": "Airport Shared Transfer 228",
+    "city": "Bangkok",
+    "price": 103,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0159",
+    "product_id": "P0229",
+    "title_en": "Garden Admission 229",
+    "city": "Chengdu",
+    "price": 104,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0160",
+    "product_id": "P0230",
+    "title_en": "City Museum, Entry Ticket 230",
+    "city": "Guangzhou",
+    "price": 105,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0161",
+    "product_id": "P0231",
+    "title_en": "Old Town \"Highlights\" Walk 231",
+    "city": "Shanghai",
+    "price": 106,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0162",
+    "product_id": "P0232",
+    "title_en": "River Cruise 232",
+    "city": "Beijing",
+    "price": 107,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0163",
+    "product_id": "P0233",
+    "title_en": "Airport Shared Transfer 233",
+    "city": "Bangkok",
+    "price": 108,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0164",
+    "product_id": "P0234",
+    "title_en": "Garden Admission 234",
+    "city": "Chengdu",
+    "price": 109,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0165",
+    "product_id": "P0235",
+    "title_en": "City Museum, Entry Ticket 235",
+    "city": "Guangzhou",
+    "price": 110,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0166",
+    "product_id": "P0236",
+    "title_en": "Old Town \"Highlights\" Walk 236",
+    "city": "Shanghai",
+    "price": 111,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0167",
+    "product_id": "P0237",
+    "title_en": "River Cruise 237",
+    "city": "Beijing",
+    "price": 112,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0168",
+    "product_id": "P0238",
+    "title_en": "Airport Shared Transfer 238",
+    "city": "Bangkok",
+    "price": 113,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0169",
+    "product_id": "P0239",
+    "title_en": "Garden Admission 239",
+    "city": "Chengdu",
+    "price": 114,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0170",
+    "product_id": "P0240",
+    "title_en": "City Museum, Entry Ticket 240",
+    "city": "Guangzhou",
+    "price": 115,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-27T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0171",
+    "product_id": "P0241",
+    "title_en": "Old Town \"Highlights\" Walk 241",
+    "city": "Shanghai",
+    "price": 999,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0172",
+    "product_id": "P0242",
+    "title_en": "River Cruise 242",
+    "city": "Beijing",
+    "price": 999,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0173",
+    "product_id": "P0243",
+    "title_en": "Airport Shared Transfer 243",
+    "city": "Bangkok",
+    "price": 999,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0174",
+    "product_id": "P0244",
+    "title_en": "Garden Admission 244",
+    "city": "Chengdu",
+    "price": 999,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0175",
+    "product_id": "P0245",
+    "title_en": "City Museum, Entry Ticket 245",
+    "city": "Guangzhou",
+    "price": 999,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0176",
+    "product_id": "P0246",
+    "title_en": "Old Town \"Highlights\" Walk 246",
+    "city": "Shanghai",
+    "price": 999,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0177",
+    "product_id": "P0247",
+    "title_en": "River Cruise 247",
+    "city": "Beijing",
+    "price": 999,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0178",
+    "product_id": "P0248",
+    "title_en": "Airport Shared Transfer 248",
+    "city": "Bangkok",
+    "price": 999,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0179",
+    "product_id": "P0249",
+    "title_en": "Garden Admission 249",
+    "city": "Chengdu",
+    "price": 999,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0180",
+    "product_id": "P0250",
+    "title_en": "City Museum, Entry Ticket 250",
+    "city": "Guangzhou",
+    "price": 999,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-28T08:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0181",
+    "product_id": " ",
+    "title_en": "Old Town \"Highlights\" Walk 251",
+    "city": "Shanghai",
+    "price": 126,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0182",
+    "product_id": "P0252",
+    "title_en": "",
+    "city": "Beijing",
+    "price": 127,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0183",
+    "product_id": "P0253",
+    "title_en": "Airport Shared Transfer 253",
+    "city": null,
+    "price": 128,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0184",
+    "product_id": "P0254",
+    "title_en": "Garden Admission 254",
+    "city": "Chengdu",
+    "price": 0,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0185",
+    "product_id": "P0255",
+    "title_en": "City Museum, Entry Ticket 255",
+    "city": "Guangzhou",
+    "price": -10,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0186",
+    "product_id": "P0256",
+    "title_en": "Old Town \"Highlights\" Walk 256",
+    "city": "Shanghai",
+    "price": "100",
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0187",
+    "product_id": "P0257",
+    "title_en": "River Cruise 257",
+    "city": "Beijing",
+    "price": true,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0188",
+    "product_id": "P0258",
+    "title_en": "Airport Shared Transfer 258",
+    "city": "Bangkok",
+    "price": null,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0189",
+    "product_id": "P0259",
+    "title_en": "Garden Admission 259",
+    "city": "Chengdu",
+    "price": 12.345,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0190",
+    "product_id": "P0260",
+    "title_en": "City Museum, Entry Ticket 260",
+    "city": "Guangzhou",
+    "price": 135,
+    "currency": "EUR",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0191",
+    "product_id": "P0261",
+    "title_en": "Old Town \"Highlights\" Walk 261",
+    "city": "Shanghai",
+    "price": 136,
+    "currency": "CNY",
+    "status": "soldout",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0192",
+    "product_id": "P0262",
+    "title_en": "River Cruise 262",
+    "city": "Beijing",
+    "price": 137,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-02-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0193",
+    "product_id": " ",
+    "title_en": "Airport Shared Transfer 263",
+    "city": "Bangkok",
+    "price": 138,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0194",
+    "product_id": "P0264",
+    "title_en": "",
+    "city": "Chengdu",
+    "price": 139,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0195",
+    "product_id": "P0265",
+    "title_en": "City Museum, Entry Ticket 265",
+    "city": null,
+    "price": 140,
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0196",
+    "product_id": "P0266",
+    "title_en": "Old Town \"Highlights\" Walk 266",
+    "city": "Shanghai",
+    "price": 0,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0197",
+    "product_id": "P0267",
+    "title_en": "River Cruise 267",
+    "city": "Beijing",
+    "price": -10,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0198",
+    "product_id": "P0268",
+    "title_en": "Airport Shared Transfer 268",
+    "city": "Bangkok",
+    "price": "100",
+    "currency": "USD",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0199",
+    "product_id": "P0269",
+    "title_en": "Garden Admission 269",
+    "city": "Chengdu",
+    "price": true,
+    "currency": "THB",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  },
+  {
+    "record_id": "DELTA-0200",
+    "product_id": "P0270",
+    "title_en": "City Museum, Entry Ticket 270",
+    "city": "Guangzhou",
+    "price": null,
+    "currency": "CNY",
+    "status": "active",
+    "updated_at": "2026-10-30T09:00:00Z"
+  }
+]

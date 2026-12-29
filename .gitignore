@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+test/
+delta_200_copy.json
+outputs/demo_modified/
+*.mp4
+*.zip
+.DS_Store
+Thumbs.db
