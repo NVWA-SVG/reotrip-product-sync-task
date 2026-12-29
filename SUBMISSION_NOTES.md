@@ -1,5 +1,10 @@
 # REOTRIP 产品自动化开发实习生任务 — 提交说明
 
+- **提交人**：郭家荣
+- **GitHub 仓库**：https://github.com/NVWA-SVG/reotrip-product-sync-task
+- **演示录屏（GitHub Release，免登录访问/下载）**：https://github.com/NVWA-SVG/reotrip-product-sync-task/releases/tag/v1.0
+  - 视频直链：https://github.com/NVWA-SVG/reotrip-product-sync-task/releases/download/v1.0/reotrip_demo_video.mp4
+
 ## 运行环境与命令
 
 - **环境要求**：Python 3.10+（实测 Python 3.12.4），仅使用标准库（`argparse`、`csv`、`datetime`、`decimal`、`json`、`pathlib`、`re`），**无第三方依赖**。
